@@ -1,0 +1,185 @@
+[
+ {
+  "company": "EXOTANIUM, INC.",
+  "past": [
+   {
+    "id": "1842846",
+    "title": "SBIR Phase I: X-Containers: Fast, Secure Containers for a Cloud-Native World",
+    "year": 2019,
+    "topics": [
+     "8032"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) Phase I project will be to improve security of cloud computing without sacrificing performance and cost efficiency. Cloud computing has proven to be a disruptive technology in the Information Technology (IT) sector, and the application container market is a rapidly growing segment of this sector. Although containers provide a simpler and more efficient apparatus to host applications in the cloud, there are important problems to address, such as weak security isolation, low kernel compatibility, and poor kernel customization. Security is the most common concern because one infected kernel can affect a multitude of containers. So far, each organization that has adopted container applications has been required to independently ensure their own security. One study found that a majority (54% of participants) ran containers on top of virtual machines (VMs) for security isolation, which sacrifices performance and cost efficiency. Thus, there is a significant need to provide a container architecture that supports greater security without sacrificing performance and cost efficiency. This project addresses this urgent need, and the resulting technology can be applied broadly to domains such as cloud computing, Information Technology (IT) infrastructures, Network Function Virtualization (NFV), etc.\r\n\r\nThis Small Business Innovation Research (SBIR) Phase I project will further improve usability, security, and efficiency of a novel software application container architecture, so that it can be easily deployed and evaluated by customers. While the current platform can run Docker containers without modifications, it is incompatible with the Docker and Kubernetes orchestration platforms, which is a probable obstacle to adoption for many container users and developers. The novel containers can run unmodified iterations of existing applications and automatically optimize performance of many applications by patching the binary during runtime. However, it is challenging to handle complicated scenarios in the application binary, and a more sophisticated technique is required to further improve the coverage of the automatic binary optimization module. Due to the licensing requirements of some of the software the novel container platform is based on, the research prototype is run open-source. The goal of this project is to address these limitations and challenges through five major objectives: support Docker and Kubernetes ecosystem compatibility; improve automatic binary optimization coverage; re-design the platform to avoid open-source license violations; further improve security; develop an automatic installation tool and a product demonstration.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria."
+   }
+  ],
+  "next": {
+   "id": "2025878",
+   "title": "SBIR Phase I: Intelligent, real-time migration of software containers to optimize cloud computing resources",
+   "year": 2020,
+   "topics": [
+    "8032"
+   ]
+  }
+ },
+ {
+  "company": "New Iridium",
+  "past": [
+   {
+    "id": "1947053",
+    "title": "SBIR Phase I: Development and commercialization of organic photocatalysts for light-driven C-N cross-coupling reaction",
+    "year": 2019,
+    "topics": [
+     "8030"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) project is to develop special metal-free catalysts to dramatically reduce chemical manufacturing costs. In addition, these catalysts significantly expand the range of light-driven reactions, leading to profound advancements in pharmaceuticals, healthcare, agriculture, biology, material science, and other industries. Because light-driven chemical technology predominantly relies on scarce and expensive precious metal catalysts, it is limited today to small-scale R&D applications only. At scale, light-driven technology using metal-free catalysts can greatly reduce chemical manufacturing costs by replacing conventional reactions that rely on expensive precious metals, which are also limited to specific classes of reactions. This new chemistry will significantly expand the possibilities for applications of light-driven chemical technology, leading to novel products and greater consumer access through lower costs.\r\n\r\nThis Small Business Innovation Research (SBIR) Phase I project proposes to demonstrate the suitability of metal-free (organic) photoredox catalysts (PCs) in challenging and important pharmaceutical reactions. Organic PCs are key enablers of photoredox catalysis, an emerging field of chemistry gaining significant traction in drug development. Driven by light absorption, photoredox catalysis offers significant advantages over conventional heat-driven methods (e.g. Pd catalysis), including cost, ease of use, and broadened fields-of-use. Importantly, organic PCs are sustainable and scalable alternatives to predominantly used precious metal PCs, allowing photoredox catalysis to extend to full industrial use, including drug manufacturing. To spur industrial adoption of photoredox catalysis, research objectives include proving feasibility of organic PCs in medicinally important reactions, while expanding substrate scope to include biologically relevant and highly functionalized substrates typically used in drug designs. Photoredox-catalyzed reactions powered by organic PCs will access new chemistries beyond capabilities of conventional heat-driven catalysis. In addition, guided by quantum simulations, new high-performance organic PCs will be developed with unique properties beyond those reported in the literature, unlocking new transformations.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria."
+   }
+  ],
+  "next": {
+   "id": "2027590",
+   "title": "STTR Phase I: Enabling Rapid Scale-up of COVID-19 Treatment using Next-Generation Light Driven Chemistry",
+   "year": 2020,
+   "topics": [
+    "8030"
+   ]
+  }
+ },
+ {
+  "company": "Koliber Biosciences Inc.",
+  "past": [
+   {
+    "id": "1447207",
+    "title": "SBIR Phase I: Production of capsaicinoids from microorganisms.",
+    "year": 2014,
+    "topics": [
+     "8038"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) Phase I project is the development of a novel production technology for capsaicin, a high value plant natural product with applications in the food, pharmaceutical, and deterrent industries. Most capsaicin today is made near chili pepper farms with access to low cost labor, primarily in India and China. The supply of capsaicin is impacted by weather variations resulting in large fluctuations in both quality and quantity of capsaicin on the market. The proposed microbial fermentation technology offers several solutions. Fermentation can be deployed worldwide and can fulfill sudden market demand in days rather than months. It enables tight control over the manufacturing process providing a consistent quality product. More importantly, this technology has the potential to deliver capsaicin at a price that enables market expansion and development of new applications. Commercialization of such technologies will not only solidify the leading role of the United States in synthetic biology research but also will create high tech jobs while making globally competitive products.\r\n\r\n \r\nThis SBIR Phase I project is a proposal to demonstrate the bioproduction of capsaicinoids by fermentation in a microbial host. Capsaicin is currently manufactured through chemical extraction from chili peppers. The process is inefficient and expensive. Recent advancements in synthetic biology offer the ability to engineer non-native biochemical pathways into microorganisms and produce chemicals using fermentation. In this proposal, the capsaicinoid biosynthetic pathway will be engineered into a microbial host and cultivated using a fermentation strategy that results in a faster time-to-market while maintaining a strong economic advantage. The experimental approach utilizes multivariate metabolic engineering approaches in order to arrive at optimal solutions in the most time and cost effective way. Successful demonstration of a functional capsaicinoid pathway will enable more complex engineering efforts of natural products and will greatly improve the understanding of this pathway in plants. Moreover, the synthetic biology tools discovered during the course of this research and the application of data science to synthetic biology have the potential to rapidly accelerate innovation in this field."
+   }
+  ],
+  "next": {
+   "id": "2014327",
+   "title": "SBIR Phase I: Artificial Intelligence Platform for Peptide Drug Discovery",
+   "year": 2020,
+   "topics": [
+    "8038"
+   ]
+  }
+ },
+ {
+  "company": "Advaita Corporation",
+  "past": [
+   {
+    "id": "1721898",
+    "title": "SBIR Phase I: A multi-omics data integration approach for precision medicine and improved clinical trial success",
+    "year": 2017,
+    "topics": [
+     "8030"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Technology Transfer (STTR) project will be to develop an analysis software package to significantly reduce health care costs while simultaneously improving patient care by helping select the correct treatment for each patient. Every year an estimated of 1.4 million women undergo unnecessary treatments at a cost to society of $32.2 billion for breast cancer. At the same time, some patients do not receive the treatment they need. For instance, chemotherapy is not routinely recommended after surgical tumor removal for patients with early stage lung cancer, even though the disease will recur in a large number of them. The ability to correctly identify disease subtypes and patient subgroups is a pre-condition to the ability to distinguish between patients that need the most aggressive treatments, and those who will never progress or recur. Further, the proposed approach can improve the results of clinical trials. With an estimated 2,300 Phase III clinical trials per year in the US, a full 50% of them are destined for failure with a loss of $1 billion/year. This can be avoided if the correct inclusion criteria are defined, and the drug is administered only to the people most likely to respond.\r\n\r\nThis STTR Phase I project proposes to develop a novel software package able to identify subtypes of disease based on the integration of multiple types of omics data. Many drug candidates fail and many patients receive inappropriate treatment because of the current inability to distinguish between subgroups of patients and/or subtypes of disease. Many attempts to achieve this based solely on gene expression signatures have been undertaken but yielded only modest success so far. In addition, very few approaches are able to combine multiple data types and most of the time the analysis of each data type leads to different subgroups that are very hard to interpret. The technology proposed here will be able to discover clinically relevant disease subtypes by integrating multiple types of high-throughput data such as mRNAs, miRNAs, methylation, etc. The goal of this project is to implement this technology as a software package that will facilitate its application in large scale consistent with real-world use. In addition, the plan is to assess the feasibility of this technology by performing an extensive comparison with the top three existing approaches:  Consensus clustering, similarity network fusion, and iClusterPlus using over 1,800 real patient data from 12 different studies."
+   },
+   {
+    "id": "1853207",
+    "title": "SBIR Phase II: A multi-omics data integration approach for precision medicine and improved clinical trial success",
+    "year": 2019,
+    "topics": [
+     "8038"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) Phase II project will be the development of an analysis method and software package to identify human disease subtypes using omics data.  This technology will enable the ability to provide personalized treatment for patients, and more successful and cost-effective clinical trials, bring drugs to market more rapidly.  The goal is identification of disease subtypes and patient subgroups, a prerequisite to the ability to distinguish between patients who are in danger and need the most aggressive treatments, and those who are less suited to treatment because they will never progress or recur or they will develop resistance. Currently, 70% of drugs entering Phase III clinical trials fail, leading to a loss of more than $1 trillion per year. This may be avoided by refining trial inclusion criteria and administering the drug only to the patients most likely to respond. The technology is designed to identify patient subgroups most likely to respond or not respond to a given treatment. This technology also may reduce the cost of prophylactic clinical trials by reducing the number of subjects and/or duration necessary to achieve sufficient power. The technology will significantly reduce drug development costs while simultaneously improving patient care by selecting the correct treatment for each patient. \r\n\r\nThe intellectual merit of this SBIR Phase II project is to develop a novel analysis method and software package that is able to identify subtypes of disease based on the integration of multiple types of omics data. Many drug candidates fail and many patients receive inappropriate treatment because of the current inability to distinguish between subgroups of patients (respondents vs. non-respondents) and/or subtypes of disease (aggressive vs. non-aggressive). The current unmet challenge is to discover the molecular subtypes of disease and subgroups of patients. Attempts to achieve this based solely on gene expression signatures have been undertaken but yielded only modest success (very few gene expression tests are FDA-approved to date). The technology proposed here may be used to discover clinically relevant disease subtypes by integrating multiple types of high-throughput data. In addition, the Phase I results obtained on real patient data demonstrated that the technology is able to distinguish between more and less aggressive types of cancer based on their molecular profiles alone. This Phase II project proposes to extend this technology to integrate genomic and clinical data.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria."
+   }
+  ],
+  "next": {
+   "id": "2029572",
+   "title": "SBIR Phase I: A knowledge base and drug repurposing platform for COVID-19",
+   "year": 2020,
+   "topics": [
+    "8038"
+   ]
+  }
+ },
+ {
+  "company": "Vaxess Technologies, Inc.",
+  "past": [
+   {
+    "id": "1632434",
+    "title": "SBIR Phase II: A New Approach to Developing a Heat-stable Rotavirus Vaccine",
+    "year": 2016,
+    "topics": [
+     "8038",
+     "8042"
+    ],
+    "text": "The broader impact/commercial potential of this Small Business Innovation Research (SBIR) Phase II project will be to increase global access to vaccines and reduce mortality associated with infectious diseases. As an example, Rotavirus is a major cause of severe gastroenteritis among young children and lack of vaccination results in 450,000 deaths annually. A thermostable rotavirus vaccine would create cost-savings for vaccine manufacturers, national governments, and non-profit vaccine buyers and enable market access in areas of the world that lack sufficient cold-chain capacity. Successful development of a stable rotavirus vaccine would not only have significant positive impact on global rotavirus immunization efforts, but may also revolutionize the general approach to vaccine delivery and distribution. This Phase II project will advance towards commercialization a novel platform technology that both stabilizes vaccines and enables novel delivery formats. This technology has significant commercial potential in that it can be broadly applied to numerous emerging and existing vaccines in the $24 Billion global market. \r\n\r\nThe proposed project seeks to leverage the unique properties of silk to meet the global need for robust, thermostable vaccines. Thermal instability is a long-standing problem in vaccine development. Despite efforts to improve stability, current formulation approaches do not allow product storage under ambient conditions. Temperature excursions during shipment and storage are common and result in wastage or administration of suboptimal vaccines. The use of silk fibroin, a low-cost biomaterial, represents a novel approach to vaccine stabilization. The goal of the proposed research is to advance the silk-stabilization platform towards commercialization of vaccines that do not require cold storage. Building upon successful Phase I results, advanced formulation optimization studies will define a final product formulation for rotavirus that is compatible with scaled manufacturing and achieves all storage and in vivo attributes necessary for a commercial product. Through process optimization studies, fabrication of a dissolvable thin strip for oral delivery of rotavirus will be translated into a scalable manufacturing process that provides an attractive alternative to traditional drying methods. Evaluation of stabilized rotavirus vaccine films in an improved animal model will enable validation of in vivo immunogenicity and offer insight into vaccine stabilization and oral film delivery more broadly."
+   }
+  ],
+  "next": {
+   "id": "2030305",
+   "title": "SBIR Phase I: At home, single dose mRNA vaccine patch (COVID-19)",
+   "year": 2020,
+   "topics": [
+    "8038"
+   ]
+  }
+ },
+ {
+  "company": "Eye-Predict",
+  "past": [
+   {
+    "id": "1013516",
+    "title": "SBIR Phase I: Automated Display Optimization Based on Attention Predictions",
+    "year": 2010,
+    "topics": [],
+    "text": "This Small Business Innovation Research (SBIR) Phase I project will establish the feasibility of optimizing the effectiveness of commercial displays using a predictive model of human attention deployment. Traditional solutions for optimizing displays require human data. For example, during A/B testing, the target audience is exposed to alternate versions of a display (comparables) and responses such as clicks are used to determine effectiveness. A key shortcoming of traditional optimization solutions is that the number of comparables that can be tested is severely limited by the available audience.  These shortcomings will be eliminated if display optimization could be performed based on computer analyses rather than human data. The Phase I research will establish the extent to which computer-generated attention scores can predict catalog selections as measured by mouse clicks. It is anticipated that catalog items with high attention scores will be selected more frequently than catalog items with low and average attention scores. \r\n\r\nBillions of dollars are spent annually on optimizing commercial displays using techniques that require human data, such as A/B and multivariate testing, contextual and behavioral targeting, consumer research, etc. If successful, this SBIR project will result in a software-as-a-service solution for optimizing commercial displays based on attention predictions. This proposed innovation will enable large scale display optimizations that are practically impossible to perform based on human data. Another key advantage of automated optimization is that it could be performed before exposing audiences to ineffective displays. As a result, the proposed innovation will increase revenue gains from commercial displays. This innovative solution could be applied to a variety of online and offline displays, including catalogs, shelf plans, and graphic ads. Beyond display optimization, attention models could lead to important scientific and technological advances, commercial applications, and health benefits."
+   }
+  ],
+  "next": {
+   "id": "2014693",
+   "title": "SBIR Phase I: Visuotactile tests of mental domains",
+   "year": 2020,
+   "topics": [
+    "8032",
+    "8033"
+   ]
+  }
+ },
+ {
+  "company": "ZIN TECHNOLOGIES, INC",
+  "past": [
+   {
+    "id": "0321616",
+    "title": "SBIR Phase II: Large Area Platform Technology for Small Diameter Silicon Carbide",
+    "year": 2003,
+    "topics": [],
+    "text": "This Small Business Innovation Research (SBIR) Phase II project will optimize the key technologies for deployment of high-temperature pressure sensors from proven silicon carbide (SiC) sensor dies for harsh environment applications within aerospace and automotive markets. These include wafer bonding and planarization, electrical characterization, selection of integrated electronics manufacturing methods, and temperature compensation algorithms.  The Discrete Wafer Array Process (DWAP) technique will be further developed to demonstrate fabrication of SiC pressure sensors.  Prototype platforms for demonstration of low-cost and high volume manufacturability of single crystal SiC devices in conventional foundries will be provided and the semiconductor-on-insulator (SOI) technology provided by the DWAP concept will be leveraged to demonstrate superior device performance.  This work will focus on developing and optimizing the necessary technical foundation of SiC sensor dies through electrical characterization and interface electronic development, and fabrication of SiC pressure sensor dies on 4-inch platform for testing by GE and Ford.  \r\n\r\nThe increasing demand for miniaturization presents unique growth opportunities in the MEMS Market, which is estimated at $7Billion.  Combined skills in MEMS manufacturing processes, electronics system design, algorithm development, and market access are required for success. The harsh environment market segment, estimated at $4.5Billion by 2005 is poised to be a major beneficiary of the technical and cost saving superiority of Silicon Carbide (SiC) over Silicon (Si) as the primary semi-conducting material. The pressure sensor sector of the market segment will grow from $3.5Billion by 2005 to $9.06Billion, with a Compounded Annual Growth Rate (CAGR) of 16.5%.  \r\n"
+   }
+  ],
+  "next": {
+   "id": "2013933",
+   "title": "SBIR Phase I: Spherical Actuated Exploration Ballistic Legged System (Spaceballs)",
+   "year": 2020,
+   "topics": [
+    "8034"
+   ]
+  }
+ },
+ {
+  "company": "Octet Scientific, Inc.",
+  "past": [
+   {
+    "id": "1746210",
+    "title": "STTR Phase I: Organic Additives to Improve Performance in Zinc-Air Batteries",
+    "year": 2017,
+    "topics": [
+     "8030"
+    ],
+    "text": "This STTR Phase I project will remove the most critical roadblock to making long-lasting batteries from safe and economical zinc and air. Zinc is plentiful in the U.S. and zinc-air batteries have the potential to hold more than five times the energy of current lithium-ion batteries, but a key challenge for making rechargeable zinc-air batteries is that the zinc inside the battery naturally forms sharp needles called dendrites during recharging. Over time these dendrites can grow large enough to damage the inner workings of the battery, reducing efficiency and lifetime. This project will borrow principles from an adjacent field, the electroplating industry, to create new organic chemicals that will seek out and stop dendrite growth within the battery during recharging. Chemical additives have a long history in electroplating for controlling the shape of metal surfaces, and the same principles can apply to additives designed here to control zinc growth during battery recharging. This new technology will make zinc-air batteries cheaper and longer-lasting to eventually replace existing battery technologies, enabling longer-distance electric vehicles, reducing equipment weight for soldiers, contributing a valuable technology to the economy, and helping to maintain the role of the U.S. as a leader in energy storage technology.\r\n\r\n\r\n\r\nThis STTR Phase I project will identify the critical chemistry necessary to elegantly and economically suppress zinc dendrite formation, alleviating one of the most significant challenges complicating the full commercial emergence of Zn-Air battery technology. Eschewing the established tactic of applying existing chemicals from the catalog, this project will take inspiration from the PI?s experience designing additives for similar environments in the electroplating industry to introduce novel proprietary organic chemistry addressing the dendrite bottleneck directly. The key technical challenge will be to optimize the molecular features to simultaneously provide efficient dendrite suppression and low voltage loss. A broad series of molecules will be created to combine strong interactions with zinc, modest polarization, low cost and straightforward scalability. Evaluating and iterating upon these candidates in bench-scale electrochemical analyses and performance tests in coin and pouch cell batteries will yield a dendrite-suppressing product to bring significant value to Zn-Air technology and other Zn-based battery markets. At its successful conclusion, this project will not only produce products for these markets, but it will also provide molecular design principles useful for the development of other metal-based battery additives, and promote the merits of novel additive development for the broader battery industry."
+   }
+  ],
+  "next": {
+   "id": "2013880",
+   "title": "SBIR Phase I: Enabling Better Grid-Scale Energy Storage with Organic Additives",
+   "year": 2020,
+   "topics": [
+    "8030"
+   ]
+  }
+ }
+]
