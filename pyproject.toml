@@ -1,0 +1,19 @@
+[project]
+name = "grantfit"
+version = "0.1.0"
+description = "Ranks NSF small business topics for a company by how close its past work is to earlier winners."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+grantfit = "grantfit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

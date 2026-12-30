@@ -1,0 +1,562 @@
+{
+ "choice years 2012 to 2015": {
+  "all": {
+   "awards": 164,
+   "companies": 154,
+   "grantfit": {
+    "first": 99,
+    "top3": 135,
+    "first_share": 0.604,
+    "top3_share": 0.823
+   },
+   "same as last time": {
+    "first": 60,
+    "top3": 99,
+    "first_share": 0.366,
+    "top3_share": 0.604
+   },
+   "most winners": {
+    "first": 39,
+    "top3": 95,
+    "first_share": 0.238,
+    "top3_share": 0.579
+   },
+   "reads the new award": {
+    "first": 98,
+    "top3": 143,
+    "first_share": 0.598,
+    "top3_share": 0.872
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      0.146,
+      0.325
+     ],
+     "top3": [
+      0.139,
+      0.302
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.267,
+      0.457
+     ],
+     "top3": [
+      0.159,
+      0.329
+     ]
+    }
+   }
+  },
+  "no topic on record": {
+   "awards": 90,
+   "companies": 88,
+   "grantfit": {
+    "first": 53,
+    "top3": 73,
+    "first_share": 0.589,
+    "top3_share": 0.811
+   },
+   "same as last time": {
+    "first": 22,
+    "top3": 49,
+    "first_share": 0.244,
+    "top3_share": 0.544
+   },
+   "most winners": {
+    "first": 22,
+    "top3": 49,
+    "first_share": 0.244,
+    "top3_share": 0.544
+   },
+   "reads the new award": {
+    "first": 49,
+    "top3": 80,
+    "first_share": 0.544,
+    "top3_share": 0.889
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      0.211,
+      0.478
+     ],
+     "top3": [
+      0.146,
+      0.391
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.211,
+      0.478
+     ],
+     "top3": [
+      0.146,
+      0.391
+     ]
+    }
+   }
+  },
+  "topic new to the company": {
+   "awards": 118,
+   "companies": 114,
+   "grantfit": {
+    "first": 57,
+    "top3": 89,
+    "first_share": 0.483,
+    "top3_share": 0.754
+   },
+   "same as last time": {
+    "first": 22,
+    "top3": 53,
+    "first_share": 0.186,
+    "top3_share": 0.449
+   },
+   "most winners": {
+    "first": 25,
+    "top3": 61,
+    "first_share": 0.212,
+    "top3_share": 0.517
+   },
+   "reads the new award": {
+    "first": 58,
+    "top3": 98,
+    "first_share": 0.492,
+    "top3_share": 0.831
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      0.188,
+      0.395
+     ],
+     "top3": [
+      0.2,
+      0.408
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.155,
+      0.375
+     ],
+     "top3": [
+      0.128,
+      0.345
+     ]
+    }
+   }
+  },
+  "by_year": {
+   "2012": {
+    "awards": 59,
+    "companies": 58,
+    "grantfit": {
+     "first": 36,
+     "top3": 46,
+     "first_share": 0.61,
+     "top3_share": 0.78
+    },
+    "same as last time": {
+     "first": 19,
+     "top3": 34,
+     "first_share": 0.322,
+     "top3_share": 0.576
+    },
+    "most winners": {
+     "first": 16,
+     "top3": 36,
+     "first_share": 0.271,
+     "top3_share": 0.61
+    },
+    "reads the new award": {
+     "first": 33,
+     "top3": 48,
+     "first_share": 0.559,
+     "top3_share": 0.814
+    }
+   },
+   "2013": {
+    "awards": 47,
+    "companies": 44,
+    "grantfit": {
+     "first": 26,
+     "top3": 39,
+     "first_share": 0.553,
+     "top3_share": 0.83
+    },
+    "same as last time": {
+     "first": 21,
+     "top3": 31,
+     "first_share": 0.447,
+     "top3_share": 0.66
+    },
+    "most winners": {
+     "first": 17,
+     "top3": 27,
+     "first_share": 0.362,
+     "top3_share": 0.574
+    },
+    "reads the new award": {
+     "first": 28,
+     "top3": 43,
+     "first_share": 0.596,
+     "top3_share": 0.915
+    }
+   },
+   "2014": {
+    "awards": 25,
+    "companies": 24,
+    "grantfit": {
+     "first": 19,
+     "top3": 22,
+     "first_share": 0.76,
+     "top3_share": 0.88
+    },
+    "same as last time": {
+     "first": 11,
+     "top3": 14,
+     "first_share": 0.44,
+     "top3_share": 0.56
+    },
+    "most winners": {
+     "first": 4,
+     "top3": 10,
+     "first_share": 0.16,
+     "top3_share": 0.4
+    },
+    "reads the new award": {
+     "first": 16,
+     "top3": 23,
+     "first_share": 0.64,
+     "top3_share": 0.92
+    }
+   },
+   "2015": {
+    "awards": 33,
+    "companies": 32,
+    "grantfit": {
+     "first": 18,
+     "top3": 28,
+     "first_share": 0.545,
+     "top3_share": 0.848
+    },
+    "same as last time": {
+     "first": 9,
+     "top3": 20,
+     "first_share": 0.273,
+     "top3_share": 0.606
+    },
+    "most winners": {
+     "first": 2,
+     "top3": 22,
+     "first_share": 0.061,
+     "top3_share": 0.667
+    },
+    "reads the new award": {
+     "first": 21,
+     "top3": 29,
+     "first_share": 0.636,
+     "top3_share": 0.879
+    }
+   }
+  }
+ },
+ "test years 2016 to 2020": {
+  "all": {
+   "awards": 117,
+   "companies": 116,
+   "grantfit": {
+    "first": 73,
+    "top3": 103,
+    "first_share": 0.624,
+    "top3_share": 0.88
+   },
+   "same as last time": {
+    "first": 69,
+    "top3": 94,
+    "first_share": 0.59,
+    "top3_share": 0.803
+   },
+   "most winners": {
+    "first": 36,
+    "top3": 83,
+    "first_share": 0.308,
+    "top3_share": 0.709
+   },
+   "reads the new award": {
+    "first": 73,
+    "top3": 105,
+    "first_share": 0.624,
+    "top3_share": 0.897
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      -0.069,
+      0.145
+     ],
+     "top3": [
+      -0.009,
+      0.162
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.195,
+      0.44
+     ],
+     "top3": [
+      0.068,
+      0.274
+     ]
+    }
+   }
+  },
+  "no topic on record": {
+   "awards": 19,
+   "companies": 19,
+   "grantfit": {
+    "first": 9,
+    "top3": 17,
+    "first_share": 0.474,
+    "top3_share": 0.895
+   },
+   "same as last time": {
+    "first": 3,
+    "top3": 10,
+    "first_share": 0.158,
+    "top3_share": 0.526
+   },
+   "most winners": {
+    "first": 3,
+    "top3": 10,
+    "first_share": 0.158,
+    "top3_share": 0.526
+   },
+   "reads the new award": {
+    "first": 8,
+    "top3": 16,
+    "first_share": 0.421,
+    "top3_share": 0.842
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      0.0,
+      0.632
+     ],
+     "top3": [
+      0.053,
+      0.684
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.0,
+      0.632
+     ],
+     "top3": [
+      0.053,
+      0.684
+     ]
+    }
+   }
+  },
+  "topic new to the company": {
+   "awards": 45,
+   "companies": 45,
+   "grantfit": {
+    "first": 18,
+    "top3": 34,
+    "first_share": 0.4,
+    "top3_share": 0.756
+   },
+   "same as last time": {
+    "first": 3,
+    "top3": 22,
+    "first_share": 0.067,
+    "top3_share": 0.489
+   },
+   "most winners": {
+    "first": 8,
+    "top3": 23,
+    "first_share": 0.178,
+    "top3_share": 0.511
+   },
+   "reads the new award": {
+    "first": 17,
+    "top3": 36,
+    "first_share": 0.378,
+    "top3_share": 0.8
+   },
+   "lead_over": {
+    "same as last time": {
+     "first": [
+      0.178,
+      0.489
+     ],
+     "top3": [
+      0.067,
+      0.467
+     ]
+    },
+    "most winners": {
+     "first": [
+      0.044,
+      0.422
+     ],
+     "top3": [
+      0.044,
+      0.444
+     ]
+    }
+   }
+  },
+  "by_year": {
+   "2016": {
+    "awards": 28,
+    "companies": 28,
+    "grantfit": {
+     "first": 22,
+     "top3": 27,
+     "first_share": 0.786,
+     "top3_share": 0.964
+    },
+    "same as last time": {
+     "first": 16,
+     "top3": 23,
+     "first_share": 0.571,
+     "top3_share": 0.821
+    },
+    "most winners": {
+     "first": 5,
+     "top3": 20,
+     "first_share": 0.179,
+     "top3_share": 0.714
+    },
+    "reads the new award": {
+     "first": 23,
+     "top3": 27,
+     "first_share": 0.821,
+     "top3_share": 0.964
+    }
+   },
+   "2017": {
+    "awards": 13,
+    "companies": 13,
+    "grantfit": {
+     "first": 7,
+     "top3": 11,
+     "first_share": 0.538,
+     "top3_share": 0.846
+    },
+    "same as last time": {
+     "first": 6,
+     "top3": 7,
+     "first_share": 0.462,
+     "top3_share": 0.538
+    },
+    "most winners": {
+     "first": 3,
+     "top3": 7,
+     "first_share": 0.231,
+     "top3_share": 0.538
+    },
+    "reads the new award": {
+     "first": 7,
+     "top3": 12,
+     "first_share": 0.538,
+     "top3_share": 0.923
+    }
+   },
+   "2018": {
+    "awards": 14,
+    "companies": 14,
+    "grantfit": {
+     "first": 7,
+     "top3": 13,
+     "first_share": 0.5,
+     "top3_share": 0.929
+    },
+    "same as last time": {
+     "first": 9,
+     "top3": 14,
+     "first_share": 0.643,
+     "top3_share": 1.0
+    },
+    "most winners": {
+     "first": 4,
+     "top3": 11,
+     "first_share": 0.286,
+     "top3_share": 0.786
+    },
+    "reads the new award": {
+     "first": 9,
+     "top3": 13,
+     "first_share": 0.643,
+     "top3_share": 0.929
+    }
+   },
+   "2019": {
+    "awards": 14,
+    "companies": 14,
+    "grantfit": {
+     "first": 5,
+     "top3": 10,
+     "first_share": 0.357,
+     "top3_share": 0.714
+    },
+    "same as last time": {
+     "first": 7,
+     "top3": 9,
+     "first_share": 0.5,
+     "top3_share": 0.643
+    },
+    "most winners": {
+     "first": 7,
+     "top3": 7,
+     "first_share": 0.5,
+     "top3_share": 0.5
+    },
+    "reads the new award": {
+     "first": 5,
+     "top3": 10,
+     "first_share": 0.357,
+     "top3_share": 0.714
+    }
+   },
+   "2020": {
+    "awards": 48,
+    "companies": 48,
+    "grantfit": {
+     "first": 32,
+     "top3": 42,
+     "first_share": 0.667,
+     "top3_share": 0.875
+    },
+    "same as last time": {
+     "first": 31,
+     "top3": 41,
+     "first_share": 0.646,
+     "top3_share": 0.854
+    },
+    "most winners": {
+     "first": 17,
+     "top3": 38,
+     "first_share": 0.354,
+     "top3_share": 0.792
+    },
+    "reads the new award": {
+     "first": 29,
+     "top3": 43,
+     "first_share": 0.604,
+     "top3_share": 0.896
+    }
+   }
+  }
+ }
+}
